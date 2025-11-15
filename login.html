@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="styles.css" /><!-- خارجي CSS-->
+</head>
+
+<body dir="rtl">
+  <h1 style="font-size: 40px;">تسجيل دخول</h1><!-- عنوان الصفحة -->
+
+
+  <div>
+    <!-- فورم التسجيل -->
+    <form action="#" onsubmit="return validation()">
+
+      <!-- حقل اسم المستخدم -->
+      <div>
+        <label for="user"> اسم المستخدم </label>
+        <input type="text" name="user" id="user" autocomplete="off" />
+        <span id="username"></span><!-- عرض الرسائل الخطأ لاسم المستخدم -->
+      </div>
+
+      <!-- حقل البريد الإلكتروني -->
+      <div>
+        <label> كلمة المرور </label>
+        <input type="password" name="pass" id="pass" autocomplete="off" />
+        <span id="passwords"></span><!-- عرض الرسائل الخطأ لكلمة السر -->
+      </div>
+
+      <!-- زر الإرسال -->
+      <input type="submit" name="submit" value="ارسال" autocomplete="off" />لا تملك حساب؟
+      <a href="index.html">SignUp</a>
+    </form>
+  </div>
+
+  <!-- تضمين ملف السكريبت الخاص بالصفحة -->
+  <script src="scripts/login.js"></script>
+</body>
+
+</html>

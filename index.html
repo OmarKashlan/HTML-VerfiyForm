@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Sign up</title>
+  <link rel="stylesheet" type="text/css" href="styles.css"> <!-- خارجي CSS-->
+</head>
+
+<body dir="rtl">
+  <h1>انشاء حساب</h1><!-- عنوان الصفحة -->
+  <h3>مشروع التأكد من المعلومات</h3>
+
+  <div>
+    <!-- فورم التسجيل -->
+    <form action="#" onsubmit="return validation()">
+
+      <!-- حقل اسم المستخدم -->
+      <div>
+        <label for="name"> الاسم </label>
+        <input type="text" name="name" id="name" autocomplete="off" />
+      </div>
+
+      <!-- حقل البريد الإلكتروني -->
+      <div>
+        <label> الايميل </label>
+        <input type="text" name="email" id="emails" autocomplete="off" />
+        <span id="emailids"></span><!-- عرض الرسائل الخطأ للبريد الإلكتروني -->
+      </div>
+
+      <!-- حقل اسم المستخدم -->
+      <div>
+        <label for="user"> اسم المستخدم </label>
+        <input type="text" name="user" id="user" autocomplete="off" />
+        <span id="username"></span><!-- عرض الرسائل الخطأ لاسم المستخدم -->
+      </div>
+
+      <!-- حقل كلمة السر -->
+      <div>
+        <label> كلمة السر </label>
+        <input type="password" name="pass" id="pass" autocomplete="off" />
+        <span id="passwords"></span><!-- عرض الرسائل الخطأ لكلمة السر -->
+      </div>
+
+      <!-- حقل تأكيد كلمة المرور -->
+      <div>
+        <label> تأكيد كلمة المرور </label>
+        <input type="password" name="conpass" id="conpass" autocomplete="off" />
+        <span id="confrmpass"></span><!-- عرض الرسائل الخطأ لتأكيد كلمة المرور -->
+      </div>
+
+      <!-- حقل رقم الهاتف -->
+      <div>
+        <label> رقم الهاتف </label>
+        <input type="text" name="mobile" id="mobileNumber" autocomplete="off" />
+        <span id="mobileno"></span><!-- عرض الرسائل الخطأ لرقم الهاتف -->
+      </div>
+
+      <!-- زر الإرسال -->
+      <input type="submit" name="submit" value="ارسال" autocomplete="off" />
+
+      <!-- زر إعادة التعيين -->
+      <center><input type="reset" name="reset" value="Reset" autocomplete="off" /> هل لديك حساب بالفعل؟ <a
+          href="login.html">Login</a></center>
+    </form>
+  </div>
+
+  <!-- تضمين ملف السكريبت الخاص بالصفحة -->
+  <script src="scripts/signup.js"></script>
+</body>
+
+</html>

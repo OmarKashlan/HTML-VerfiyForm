@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box; /* جعل الحجم يشمل حجم الحدود والهوامش بالكامل دون تضخيم العناصر */
+}
+
+body {
+    background-color: #e7e7e7;
+    font-family: Segoe UI;
+}
+
+h1,
+h3 {
+    text-align: center;
+    padding: 2px;
+    color: #007bff; /* تحديد لون النص */
+}
+
+form {
+    max-width: 400px; /* تحديد أقصى عرض للفورم */
+    margin: 0 auto; /* توسيط فورم في الصفحة */
+    padding: 20px; /* إضافة هوامش داخلية للفورم */
+    background-color: #ffffff; /* تحديد لون خلفية فورم */
+    border-radius: 8px; /* إضافة حواف منحنية للفورم */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* إضافة ظل للفورم */
+}
+
+label {
+    font-weight: bold; /* تحديد سمك الخط */
+    color: #555; /* تحديد لون النص */
+}
+
+input {
+    width: 100%; /* تحديد عرض الحقل بنسبة 100% من العرض المتاح */
+    padding: 10px; /* إضافة هوامش داخلية لحقل الإدخال */
+    margin-bottom: 15px; /* تحديد هوامش سفلية للحقول */
+    border: 1px solid #ccc; /* تحديد سمك ولون الحدود */
+    border-radius: 4px; /* إضافة حواف منحنية لحقول الإدخال */
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #007bff; /* تحديد لون خلفية الزر */
+    color: #ffffff; /* تحديد لون النص */
+    border: none; /* إزالة الحدود */
+    border-radius: 4px; /* إضافة حواف منحنية للزر */
+    padding: 10px 20px; /* تحديد هوامش داخلية للزر */
+    cursor: pointer; /* تغيير شكل المؤشر   */
+    transition: background-color 0.3s ease; /* إضافة تأثير انتقالي لتغيير لون الخلفية عند التحويم */
+}
+
+/* تنسيق زر الإلغاء */
+input[type="reset"] {
+    background-color: #ff2f00; /* تحديد لون خلفية زر الإلغاء */
+}
+
+/* تحويل لون زر الإلغاء عند وضع المؤشر */
+input[type="reset"]:hover {
+    background-color: #9e1d00;
+}
+
+/* تحويل لون زر الإرسال عند وضع المؤشر */
+input[type="submit"]:hover{
+    background-color: #0056b3;
+}
+
+a {
+    color: #007bff; /* تحديد لون الروابط */
+    text-decoration: none; /* إزالة  الخط السفلي*/
+}
+
+/* تحويل لون الرابط عند التحويم */
+a:hover {
+    text-decoration: underline; /* الخط السفلي*/
+}
+
+/* تنسيق النص الحمراء لرسائل الخطأ */
+span {
+    color: red; /* تحديد لون النص */
+}
+
+
+#name,
+#user,
+#pass,
+#conpass,
+#mobileNumber,
+#emails {
+    border-color: #66bb6a; /* تحديد لون الحدود */
+}
